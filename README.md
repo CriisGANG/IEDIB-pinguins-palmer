@@ -10,6 +10,7 @@ Classificador de l'espècie dels pingüins de l'arxipèlag de Palmer (Adelie, Ch
 - `pinguins/pinguins_predict_app.py`: servidor Flask amb un servei per a cada model (`/predict/lr`, `/predict/svm`, `/predict/tree` i `/predict/knn`) al port 8000.
 - `notebooks/client.ipynb`: client que envia dues peticions a cada model amb `curl`.
 - `environment.yml`: entorn de Conda exportat.
+- `.vscode/settings.json`: configuració de VS Code perquè gestioni els entorns amb Conda.
 
 ## Execució
 
