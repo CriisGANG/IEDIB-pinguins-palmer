@@ -4,7 +4,7 @@ Classificador de l'espècie dels pingüins de l'arxipèlag de Palmer (Adelie, Ch
 
 ## Estructura
 
-- `notebooks/pinguins.ipynb`: preparació de les dades (dataset `penguins` de Seaborn), entrenament dels quatre models i serialització.
+- `notebooks/pinguins.ipynb`: preparació de les dades (dataset `penguins` de Seaborn), entrenament dels quatre models, serialització i una anàlisi per comentar les peticions (mitjanes de cada espècie, l'error del KNN amb els seus veïns i l'arbre de decisió).
 - `models/`: els quatre models serialitzats amb Pickle (`pinguins-lr.pck`, `pinguins-svm.pck`, `pinguins-tree.pck` i `pinguins-knn.pck`). Cada fitxer guarda el `DictVectorizer`, el `StandardScaler` i el model.
 - `pinguins/pinguins_predict_service.py`: prepara les dades d'un pingüí nou i fa la predicció.
 - `pinguins/pinguins_predict_app.py`: servidor Flask amb un servei per a cada model (`/predict/lr`, `/predict/svm`, `/predict/tree` i `/predict/knn`) al port 8000.
